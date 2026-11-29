@@ -16,6 +16,11 @@ flow or failure paths, and a table or code block for exact values or output.
 Label units and conditions. Describe visuals in text and use no emoji.
 For UI changes, put paired captures in the comparison. Name the affected view
 and any capture gap. Use synthetic examples where captures could expose data.
+
+For a template change, run the consumer's renderer on matched base and
+candidate inputs before merge. Link the repeatable check and attach paired
+screenshots for visual output or a rendered diff and native validation for
+machine-readable output.
 -->
 
 | | |
