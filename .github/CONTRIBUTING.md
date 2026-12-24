@@ -10,9 +10,7 @@ From a checkout of the relevant repository, `gh issue create --template "Sub-iss
 
 ## Write for the reader
 
-Lead with the result, blocker or decision. Use plain English, active voice and
-concrete details. Cut setup and context the reader already has. When someone
-needs to act, say who should do what. Link evidence beside the result.
+Lead with the result, blocker or decision. Use plain English, active voice and concrete details. Cut setup and context the reader already has. When someone needs to act, say who should do what. Link evidence beside the result.
 
 | What the reader needs | Show it with |
 | --- | --- |
@@ -22,48 +20,34 @@ needs to act, say who should do what. Link evidence beside the result.
 | How parts relate | A small diagram. Group related parts and use arrows for flow or dependencies. |
 | Which checks passed | A short list or table with one result per target. Put a checkmark beside each verified target. |
 
-Give images alt text and diagrams an accessible description. For repeated statuses,
-use one plain-text legend beside the visual. Use distinct symbols so color is optional.
+Give images alt text and diagrams an accessible description. For repeated statuses, use one plain-text legend beside the visual. Use distinct symbols so color is optional.
 
 ● kept · × dropped · ⚑ flagged · ✓ allowed · ↷ skipped · — N/A
 
 ## Issue body
 
-Use the [layout guide](#write-for-the-reader) to show the change and next
-action. Put detailed checks, logs, and supporting PRs in the collapsed evidence
-section.
+Use the [layout guide](#write-for-the-reader) to show the change and next action. Put detailed checks, logs, and supporting PRs in the collapsed evidence section.
 
-Check length before publishing or updating. Count prose, including sentences
-in tables. Visualizations, icons, short labels, values and legends are exempt.
+Check length before publishing or updating. Count prose, including sentences in tables. Visualizations, icons, short labels, values and legends are exempt.
 
 | Format | Word limit |
 | --- | ---: |
 | Issue body | 120 |
 | Issue artifact | 150 |
 
-Start from the effective template in GitHub or pass its name with
-`gh issue create --template`. For a complete CLI or API body, read the
-template with `repository.issueTemplates` in the GitHub GraphQL API.
+Start from the effective template in GitHub or pass its name with `gh issue create --template`. For a complete CLI or API body, read the template with `repository.issueTemplates` in the GitHub GraphQL API.
 
 ## Pull request body
 
-Start implementation PRs with `Issue: #123` for an issue in the same repository
-or `Issue:` followed by the full issue URL for work tracked elsewhere.
+Start implementation PRs with `Issue: #123` for an issue in the same repository or `Issue:` followed by the full issue URL for work tracked elsewhere.
 
-Start from the repository's effective PR template. The
-[account default](pull_request_template.md) opens with the change, reason,
-risk and review focus. It pairs Before and After, keeps decisions and blockers
-visible, and folds supporting checks under **Checks and evidence**.
+Start from the repository's effective PR template. The [account default](pull_request_template.md) opens with the change, reason, risk and review focus. It pairs Before and After, keeps decisions and blockers visible, and folds supporting checks under **Checks and evidence**.
 
-A change to live infrastructure, access or configuration also lists its
-expected plan. A caution or warning box at the top means the approver should
-look closely before acting. Routine PRs have no box, so it stays worth reading.
+A change to live infrastructure, access or configuration also lists its expected plan. A caution or warning box at the top means the approver should look closely before acting. Routine PRs have no box, so it stays worth reading.
 
 ## Issue and PR comments
 
-For routine updates, one or two sentences usually cover what changed and what
-happens next. Link to the check or artifact for details. Use a brief list or table
-when there are several results to scan. Give a decision request its own line.
+For routine updates, one or two sentences usually cover what changed and what happens next. Link to the check or artifact for details. Use a brief list or table when there are several results to scan. Give a decision request its own line.
 
 > **Alex, approve the one-site pilot.**
 >
