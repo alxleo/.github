@@ -55,6 +55,10 @@ Start from the repository's effective PR template. The
 risk and review focus. It pairs Before and After, keeps decisions and blockers
 visible, and folds supporting checks under **Checks and evidence**.
 
+A change to live infrastructure, access or configuration also lists its
+expected plan. A caution or warning box at the top means the approver should
+look closely before acting. Routine PRs have no box, so it stays worth reading.
+
 ## Issue and PR comments
 
 For routine updates, one or two sentences usually cover what changed and what

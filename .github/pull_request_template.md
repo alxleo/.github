@@ -1,9 +1,30 @@
 Issue: <!-- #123 for this repository, or the full URL for an issue in another repository. -->
 
 <!--
+Attention box. Put one box here when the approver must look closely before
+they approve, merge or apply. Leave it out otherwise: a box on routine work
+teaches people to skip it. Use the first kind that applies.
+
+CAUTION: it deletes or replaces live data, a login or a running resource,
+a revert would not restore what it changes, or a mistake could lock people
+out or stop a shared service.
+WARNING: steps must happen in a set order, access gets wider, or a safety
+check gets weaker.
+
+Name the exact thing, what happens to it, and what to check first.
+
+> [!CAUTION]
+> **Deletes the example login.** Its credentials stop working at the apply. Before approving, check that nothing else signs in with it.
+
+> [!WARNING]
+> **Release the client first.** The old version fails once this merges. Before merging, check that the new version is installed.
+-->
+
+<!--
 Give the reviewer the change, reason, milestone progress where applicable,
 risk and review focus in at most 120 words of visible prose, including
-prose in tables and diagrams. Short labels, values and legends are exempt.
+prose in tables and diagrams. Short labels, values, resource names and
+legends are exempt.
 For low-risk config, value, documentation or revert changes a plain revert
 undoes, use at most 60 words, one short comparison, and omit empty sections.
 Use the full form for changes to components, dependencies, schemas,
@@ -37,16 +58,27 @@ the item matters, such as Before merge or Before rollout. Name the affected
 path, consequence, owner and next action. For a decision, give the choice
 and your default. If a physical-device check remains, give it a visible
 heading such as Tablet check. Name the user path, expected result, who will
-run it and when. Use a single GitHub alert for a consequential action
-a reader might otherwise miss while skimming.
-
-> [!IMPORTANT]
-> **Before rollout** · Name the check, who runs it and what they need to see.
+run it and when.
 -->
 
 | Scenario or scope | Before | After |
 | --- | --- | --- |
 | <!-- Same task or item --> | <!-- Previous result --> | <!-- New result --> |
+
+<!--
+Expected plan. Include this table when merging or applying changes live
+infrastructure, access or runtime configuration. List changed settings with
+their exact old and new values in the Before and After table above. Name
+every resource here so the approver can match it against the real plan.
+Take the counts from a real plan or a rehearsal, and say which. Add a row
+when other merged work will show in the same plan.
+
+**Expected plan** · stop if the real one differs
+
+| When | Add | Change | Destroy or replace |
+| --- | --- | --- | --- |
+| This change alone | 0 | 1: `example-policy` | 1: `example-login` |
+-->
 
 <details>
 <summary>Checks and evidence</summary>
