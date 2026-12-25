@@ -28,6 +28,7 @@ For a template change, run the consumer's renderer on matched base and candidate
 | **What this does** | <!-- One sentence on what changes for the user or maintainer. --> |
 | **Why this is needed** | <!-- What happens if we wait? Explain why this approach now. If another option was credible, name what tipped the choice. --> |
 | **Milestone progress** | <!-- Link the milestone or its acceptance issue. Name the completion criterion this PR advances and the remaining gap, if any. Omit this row if the work has no milestone. --> |
+| **Newly added** | <!-- Name each new package, service, container, network route, open port, outside connection, credential or permission, and why it is needed. Write None when there are none, in the short form too. --> |
 | **Risk / undo** | <!-- Low, Medium or High, what could go wrong, and how to undo the change. --> |
 | **Review** | <!-- Ask the question most likely to change the decision. Link directly to what the reviewer should inspect. If independent review applies, link findings and give the reviewed scope and outcome. --> |
 
