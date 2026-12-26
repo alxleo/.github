@@ -1,0 +1,10 @@
+name: Issue association
+description: Validate a tracking issue declaration or a unique Renovate dashboard
+runs:
+  using: composite
+  steps:
+    - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+      env:
+        CHECK_DIR: ${{ github.action_path }}
+      with:
+        script: return require(process.env.CHECK_DIR + "/check.cjs")({ github, context, core })
