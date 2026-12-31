@@ -26,6 +26,7 @@ For a template change, run the consumer's renderer on matched base and candidate
 | | |
 | --- | --- |
 | **What this does** | <!-- One sentence on what changes for the user or maintainer. --> |
+| **Affected services** | <!-- Name the services changed directly and any others whose availability, access or behaviour could change. For shared infrastructure, describe the full affected group. State any expected interruption. Write None if no services are affected. Keep this row in the short form too. --> |
 | **Why this is needed** | <!-- What happens if we wait? Explain why this approach now. If another option was credible, name what tipped the choice. --> |
 | **Milestone progress** | <!-- Link the milestone or its acceptance issue. Name the completion criterion this PR advances and the remaining gap, if any. Omit this row if the work has no milestone. --> |
 | **Newly added** | <!-- Name each new package, service, container, network route, open port, outside connection, credential or permission, and why it is needed. Write None when there are none, in the short form too. --> |
