@@ -1,0 +1,27 @@
+# CodeRabbit doesn't start reviews by itself in public repositories with fewer than 10 stars.
+# https://docs.coderabbit.ai/management/plans#oss-review-eligibility
+name: Request CodeRabbit review
+
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review]
+
+permissions: {}
+
+jobs:
+  request:
+    # A fork's pull request gets a read-only token, so it can't comment.
+    if: >-
+      !github.event.pull_request.draft &&
+      github.event.pull_request.user.type != 'Bot' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Ask CodeRabbit for a review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: gh pr comment "$PR_URL" --body "@coderabbitai review"
